@@ -6,6 +6,7 @@
 | --- | --- |
 | 想给 ChatGPT Plus / Pro 开通或续费 | [ChatGPT 充值与续费教程](docs/chatgpt-recharge-guide.md) |
 | 想给 Gemini 开通 Google AI Pro | [Gemini 充值与 Google AI Pro 订阅教程](docs/gemini-recharge-guide.md) |
+| 一家人准备开通 Gemini，想先了解共享额度 | [Google AI Pro 家庭共享与点数核对](docs/gemini-ai-pro-family-sharing.md) |
 | 想用 Grok 生成视频，先选对套餐 | [Grok Plus / Premium 选购核对](docs/grok-plus-vs-premium-video.md) |
 | 已付款，但页面还显示免费 | [ChatGPT 已扣款仍显示 Free](docs/chatgpt-paid-but-still-free.md) · [Gemini 到账排查](docs/gemini-recharge-guide.md#到账怎么查) |
 | 结账提示失败、已有订阅或交易待入账 | [ChatGPT 付款失败排查](docs/chatgpt-payment-failed.md) |
