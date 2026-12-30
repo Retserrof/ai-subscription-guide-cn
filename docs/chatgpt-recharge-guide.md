@@ -34,4 +34,4 @@
 
 ### Plus / Pro 能给 API 账户充值吗？
 
-不能把它当成 API 余额。ChatGPT 会员与 API 平台的账单独立；给网页账号开通会员前，先确认你需要的是 ChatGPT 界面，还是程序调用 API。[OpenAI 计费说明](https://help.openai.com/en/articles/9039756-billing-settings-in-chatgpt-vs-platform)
+ChatGPT 订阅和 API 平台仍分开结算。Plus 不包含此次 API 赠额福利；符合条件的付费 Pro 订阅至少生效 7 天后，可以主动领取福利至本人拥有的 API 组织。赠额不会增加 ChatGPT 或登录 ChatGPT 的 Codex 使用量，也不是会员付款后自动到账。先确认本人账单页开放资格和实际赠额，再选择订阅。[OpenAI 计费说明](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform) · [API 额度福利](https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions)
