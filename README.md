@@ -6,6 +6,7 @@
 | --- | --- |
 | 想给 ChatGPT Plus / Pro 开通或续费 | [ChatGPT 充值与续费教程](docs/chatgpt-recharge-guide.md) |
 | 想给 Gemini 开通 Google AI Pro | [Gemini 充值与 Google AI Pro 订阅教程](docs/gemini-recharge-guide.md) |
+| 想开通 Gemini，同时已有 YouTube 付费会员 | [AI Pro 附带 Lite 权益与旧会员续费](docs/gemini-ai-pro-youtube-premium-lite.md) |
 | Gemini 学生优惠即将到期 | [Google AI 学生会员续费及扣款核对](docs/gemini-student-offer-renewal.md) |
 | 一家人准备开通 Gemini，想先了解共享额度 | [Google AI Pro 家庭共享与点数核对](docs/gemini-ai-pro-family-sharing.md) |
 | 已有 SuperGrok / X Premium，想切换新版 | [Grok 原会员合并、退款与续费核对](docs/grok-unify-existing-subscriptions.md) |
